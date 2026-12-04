@@ -1,4 +1,4 @@
-/* SAKU CPNS 2026 — 20 paket x 110 soal latihan (2.200 butir).
+/* RUANG CPNS 2026 — 20 paket x 110 soal latihan (2.200 butir).
    Konten orisinal untuk belajar; bukan naskah resmi CAT BKN. */
 const $=id=>document.getElementById(id), STORE="saku-cpns-2026-v2";
 const state={pack:null,questions:[],index:0,answers:{},seconds:6000,timer:null,finished:false,score:0};
@@ -142,7 +142,7 @@ document.querySelectorAll(".pay-tab").forEach(b=>b.onclick=()=>{document.querySe
 $("coffeeDone").onclick=()=>toast("Terima kasih! Hubungi pengelola untuk verifikasi dukungan.");
 $("samplePdf").onclick=()=>openModal("<h2>Bonus PDF Jurus Kilat TKP & TIU 🎁</h2><p>Contoh materi bonus yang dapat disiapkan pengelola:</p><ul><li>Strategi membaca soal TKP dan mengenali kompetensi yang diuji.</li><li>Teknik eliminasi opsi dan memahami bobot pilihan.</li><li>Ringkasan silogisme, deret angka, perbandingan, dan soal cerita.</li><li>Contoh latihan beserta pembahasan.</li></ul><p><b>Catatan:</b> tautkan file PDF asli milik Anda pada tombol ini sebelum dipublikasikan.</p>");
 $("claimButton").onclick=()=>{if(!$("supporterName").value.trim()||!$("supporterContact").value.trim())return toast("Lengkapi nama dan kontak terlebih dahulu.");toast("Form demo tersimpan lokal. Hubungkan backend untuk verifikasi.");};
-$("allContributors").onclick=()=>openModal("<h2>Pesan kontributor ☕</h2><p>Terima kasih untuk semua teman belajar yang mendukung pengembangan SAKU CPNS. Area ini dapat dihubungkan ke daftar kontributor yang dikelola secara privat dan ditampilkan atas persetujuan mereka.</p>");
+$("allContributors").onclick=()=>openModal("<h2>Pesan kontributor ☕</h2><p>Terima kasih untuk semua teman belajar yang mendukung pengembangan RUANG CPNS. Area ini dapat dihubungkan ke daftar kontributor yang dikelola secara privat dan ditampilkan atas persetujuan mereka.</p>");
 $("copyLink").onclick=()=>{navigator.clipboard?.writeText(location.href).then(()=>toast("Alamat website disalin!")).catch(()=>toast("Salin alamat dari bilah browser."));};
 document.querySelectorAll(".share-buttons button").forEach(b=>b.onclick=()=>toast("Tambahkan URL publik untuk mengaktifkan tombol berbagi."));
 function openModal(content){$("modalContent").innerHTML=content;$("modal").classList.remove("hidden")}
