@@ -1,4 +1,4 @@
-# SAKU CPNS — Ruang Belajar & Arena Tryout 2026
+# RUANG CPNS — Ruang Belajar & Arena Tryout 2026
 
 Template website statis responsif untuk persiapan SKD CPNS. Dapat dijalankan langsung dari browser dan dipublikasikan gratis melalui GitHub Pages.
 
