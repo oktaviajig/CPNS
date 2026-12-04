@@ -1,48 +1,75 @@
-# Ruang Belajar CPNS — SAKU CPNS
+# SAKU CPNS — Ruang Belajar & Arena Tryout 2026
 
-Template website statis yang dapat dibuka langsung di browser dan di-host gratis melalui GitHub Pages.
+Template website statis responsif untuk persiapan SKD CPNS. Dapat dijalankan langsung dari browser dan dipublikasikan gratis melalui GitHub Pages.
 
-## Isi ZIP
-- `README.md` — panduan penggunaan dan publikasi.
-- `index.html` — struktur halaman.
-- `script.js` — 20 paket latihan, timer, navigasi, penilaian, pembahasan, dan penyimpanan progres.
-- `style.css` — desain responsif dan animasi.
+## Isi paket
+- `README.md` — panduan ini.
+- `index.html` — struktur halaman dan komponen aplikasi.
+- `style.css` — desain responsif, warna navy/krem/biru pastel, kartu membulat, bayangan lembut, dan animasi.
+- `script.js` — navigasi, jam digital, materi, glosarium, bank latihan, timer, penilaian, pembahasan, dan progres.
 
-## Menjalankan
-1. Ekstrak ZIP.
-2. Buka `index.html` di Chrome, Edge, Firefox, atau browser modern.
-3. Pilih paket pada bagian Arena Latihan.
-4. Jawab soal dan tekan Selesaikan Latihan untuk melihat hasil dan pembahasan.
+## Fitur
+1. Sidebar: Ruang Belajar, Arena Tryout, Traktir Kopi, Glosarium, Progres Saya.
+2. Dashboard: sapaan, tanggal, jam digital, pencarian, target harian, kartu motivasi, ringkasan progres.
+3. Materi: kategori TWK, TIU, TKP dan 14 kartu submateri.
+4. Arena Tryout: 20 paket, masing-masing 110 soal (30 TWK, 35 TIU, 45 TKP), timer 100 menit, navigasi soal, hasil, dan pembahasan.
+5. Traktir Kopi: tab QRIS, BCA, transfer lain, bonus PDF, form klaim demo, dan area kontributor.
+6. Progres: grafik nilai, statistik, target harian, dan riwayat aktivitas.
+7. Glosarium istilah CPNS.
 
-Tidak membutuhkan instalasi, database, atau API. Font eksternal memakai Google Fonts; jika offline, browser memakai font cadangan.
+## Bank soal dan penilaian
+Aplikasi menyediakan 20 paket dengan komposisi setiap paket:
+- TWK: 30 soal, jawaban benar bernilai 5; salah/tidak dijawab 0.
+- TIU: 35 soal, jawaban benar bernilai 5; salah/tidak dijawab 0.
+- TKP: 45 soal, bobot pilihan 1–5; tidak dijawab 0.
 
-## Isi bank soal
-Terdapat 20 paket latihan mini. Setiap paket berisi 6 soal: 2 TWK, 2 TIU, dan 2 TKP. Ini adalah paket latihan ringkas, bukan simulasi SKD penuh. Soal dan pembahasan adalah konten latihan orisinal, bukan soal resmi BKN. Pengelola dapat mengembangkan bank soal melalui konstanta `PACKAGES` di `script.js`.
+Nilai maksimal satu paket adalah 550. Waktu tryout umum 100 menit. Bank soal merupakan materi latihan orisinal yang disusun berdasarkan cakupan kompetensi KepmenPANRB 674/2026. Paket memakai variasi dan pengacakan dari kumpulan soal tematik; tema kompetensi dapat muncul kembali di paket lain untuk penguatan belajar. Ini bukan naskah resmi, bocoran, atau soal CAT BKN.
 
-Penilaian internal:
-- TWK dan TIU: benar = 5, salah/tidak dijawab = 0.
-- TKP: pilihan memiliki bobot latihan 1–5; tidak dijawab = 0.
-- Persentase hasil merupakan indikator latihan internal, bukan prediksi kelulusan resmi.
-- Progres tersimpan di localStorage browser/perangkat.
-
-## Acuan regulasi
-Ruang lingkup materi dan parameter SKD diselaraskan dengan **KepmenPANRB Nomor 674 Tahun 2026**, Lampiran I bagian F dan Lampiran II:
+### Cakupan kisi-kisi
 - TWK: nasionalisme, integritas, bela negara, empat konsensus kebangsaan, Bahasa Indonesia.
-- TIU: verbal (silogisme, penalaran induktif, analitis), numerik (berhitung, deret angka, perbandingan kuantitatif, soal cerita), dan figural (serial, analogi, penalaran matriks).
-- TKP: pelayanan publik, jejaring kerja, sosial budaya, adaptasi TIK, profesionalisme, anti-radikalisme.
-- SKD penuh: 110 soal (30 TWK, 35 TIU, 45 TKP); waktu 100 menit atau 130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus.
-- Bobot resmi: TWK/TIU benar 5 dan salah/tidak dijawab 0; TKP bernilai 1–5 dan tidak dijawab 0. Nilai kumulatif maksimal 550.
-- Ambang batas kebutuhan umum: TWK 65, TIU 80, TKP 166. Kebutuhan khusus mempunyai ketentuan ambang batas tersendiri.
+- TIU: verbal (silogisme, penalaran induktif, analitis), numerik (berhitung, deret angka, perbandingan kuantitatif, soal cerita), figural (serial, analogi, penalaran matriks).
+- TKP: pelayanan publik, jejaring kerja, sosial budaya, adaptasi terhadap perkembangan TIK, profesionalisme, anti-radikalisme.
 
-Dokumen resmi: https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf
-JDIH PANRB: https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-674-tahun-2026-tentang-2140
+### Ambang batas kebutuhan umum
+- TWK: 65
+- TIU: 80
+- TKP: 166
 
-## Deploy gratis ke GitHub Pages
+Nilai ambang batas untuk kebutuhan khusus memiliki ketentuan tersendiri. Nilai aplikasi ini adalah hasil latihan dan bukan penetapan kelulusan resmi.
+
+## Penting: atur pembayaran sebelum dipublikasikan
+Halaman Traktir Kopi sengaja memakai placeholder QRIS dan BCA, bukan QR/rekening milik orang lain dari gambar referensi.
+1. Ganti panel placeholder QRIS di `index.html` dengan gambar QRIS resmi milik Anda.
+2. Ganti teks `ISI NOMOR REKENING ANDA` dan `ISI NAMA PEMILIK REKENING` di `index.html`.
+3. Hubungkan tombol klaim dukungan dan verifikasi pembayaran ke backend/form resmi. Saat ini interaksi klaim hanya demo front-end.
+4. Tambahkan tautan PDF bonus yang Anda miliki pada tombol contoh PDF.
+5. Tampilkan pesan/nama kontributor hanya dengan persetujuan mereka.
+
+Tidak ada proses pembayaran yang aktif pada versi template ini. Jangan mengunggah bukti transfer atau data pribadi ke halaman publik.
+
+## Menjalankan secara lokal
+1. Ekstrak ZIP.
+2. Buka `index.html` dengan Chrome, Edge, Firefox, atau browser modern.
+3. Semua fungsi utama berjalan tanpa instalasi server. Progres tersimpan di `localStorage` browser pada perangkat yang sama.
+4. Font Google dapat membutuhkan koneksi internet; tersedia font cadangan jika offline.
+
+## Hosting gratis dengan GitHub Pages
 1. Buat repository baru di GitHub.
 2. Unggah keempat file ke root repository.
-3. Buka Settings → Pages.
-4. Pilih Deploy from a branch, branch `main`, folder `/ (root)`, lalu Save.
-5. Setelah deploy, alamat situs berbentuk `https://USERNAME.github.io/NAMA-REPOSITORY/`.
+3. Buka **Settings → Pages**.
+4. Pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu **Save**.
+5. Tunggu proses publikasi. URL akan berbentuk `https://USERNAME.github.io/NAMA-REPOSITORY/`.
 
-## Catatan
-KepmenPANRB 674/2026 menjadi acuan ruang lingkup dan mekanisme SKD, bukan sumber teks soal latihan. Periksa selalu pengumuman resmi instansi dan BKN karena kebijakan seleksi dapat berubah.
+## Referensi regulasi
+Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD Tahun Anggaran 2026:
+- PDF resmi JDIH PANRB: https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf
+- JDIH PANRB: https://jdih.menpan.go.id/
+
+Ruang lingkup materi SKD ada pada Lampiran I huruf F; jumlah soal, durasi, dan pembobotan ada pada Lampiran I huruf F angka 2–5; ambang batas ada pada Lampiran II.
+
+## Batasan teknis versi ini
+- Website bersifat statis; belum memakai akun/login, database cloud, sinkronisasi antarperangkat, atau panel admin.
+- Progress disimpan lokal di browser.
+- Form verifikasi pembayaran dan tautan berbagi adalah contoh UI, belum terhubung ke layanan eksternal.
+- Simbol figural ditampilkan sebagai pola teks/simbol sederhana, bukan gambar CAT resmi.
+- Soal latihan dibuat untuk pembelajaran dan perlu ditinjau kembali oleh pengajar/ahli sebelum digunakan sebagai materi komersial atau sumber resmi.
