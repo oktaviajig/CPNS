@@ -3,89 +3,143 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102b54">
-  <title>Ruang Belajar CPNS</title>
+  <meta name="description" content="Ruang Belajar CPNS — latihan TWK, TIU, TKP berdasarkan kisi-kisi SKD 2026.">
+  <meta name="theme-color" content="#102d55">
+  <title>Ruang Belajar CPNS — SAKU CPNS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#" data-page="dashboard">
-        <span class="brand-mark">RB</span>
-        <span><strong>Ruang Belajar</strong><small>Persiapan Seleksi CPNS</small></span>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Ruang Belajar CPNS">
+        <span class="brand-mark">S</span>
+        <span><span class="brand__name">SAKU <b>CPNS</b></span><small class="brand__caption">Ruang Belajar</small></span>
       </a>
-      <div class="side-label">MENU UTAMA</div>
-      <nav class="nav-menu">
-        <button class="nav-link active" data-page="dashboard"><span>⌂</span> Dashboard</button>
-        <button class="nav-link" data-page="materi"><span>▤</span> Materi Belajar</button>
-        <button class="nav-link" data-page="latihan"><span>✎</span> Latihan Soal</button>
-        <button class="nav-link" data-page="tryout"><span>◷</span> Tryout CPNS</button>
-        <button class="nav-link" data-page="progres"><span>▥</span> Progres Belajar</button>
+      <div class="sidebar__label">Menu utama</div>
+      <nav class="sidebar-nav">
+        <a class="sidebar-nav__link is-active" href="#beranda" data-nav="beranda"><span class="sidebar-nav__icon">⌂</span>Ruang Belajar</a>
+        <a class="sidebar-nav__link is-accent" href="#paket" data-nav="paket"><span class="sidebar-nav__icon">◷</span>Arena Tryout</a>
+        <a class="sidebar-nav__link" href="#materi" data-nav="materi"><span class="sidebar-nav__icon">▤</span>Materi SKD</a>
+        <a class="sidebar-nav__link" href="#progres" data-nav="progres"><span class="sidebar-nav__icon">▥</span>Progres Saya</a>
       </nav>
-      <div class="sidebar-bottom">
-        <div class="help-card"><div class="help-icon">✦</div><strong>Belajar sedikit demi sedikit</strong><p>Konsistensi adalah kunci persiapan yang baik.</p></div>
-        <div class="side-foot">© 2026 Ruang Belajar CPNS</div>
+      <div class="sidebar-note">
+        <div class="sidebar-note__eyebrow">Semangat hari ini</div>
+        <p>Belajar sedikit demi sedikit akan membawamu lebih dekat pada tujuan. Konsisten adalah kunci!</p>
       </div>
+      <div class="sidebar-social"><span>✦</span><span>◎</span><span>in</span><span>♡</span></div>
     </aside>
 
-    <main class="main-area">
-      <header class="topbar">
-        <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
-        <div class="breadcrumb">Ruang Belajar <span>/</span> <b id="currentSection">Dashboard</b></div>
-        <div class="top-actions"><span class="status-dot"></span><span class="top-status">Mode belajar mandiri</span><div class="avatar">P</div></div>
+    <main class="main-content">
+      <header class="page-header">
+        <div>
+          <div class="page-header__eyebrow">Platform persiapan seleksi ASN</div>
+          <h1 class="page-title">Ruang Belajar CPNS</h1>
+          <p class="page-subtitle">Persiapkan dirimu dengan latihan terarah dan evaluasi berkala.</p>
+        </div>
+        <div class="header-brand">SAKU<br><span>CPNS</span></div>
       </header>
-      <div class="page-wrap">
-        <section id="page-dashboard" class="page active">
-          <div class="welcome-row">
-            <div><div class="eyebrow">SELAMAT DATANG</div><h1>Siap meningkatkan kemampuanmu?</h1><p class="muted">Atur ritme belajar, pahami materi, dan ukur kesiapanmu menghadapi seleksi CPNS.</p></div>
-            <div class="welcome-art"><span>✦</span><div class="art-book">▤</div><i></i></div>
-          </div>
-          <div class="stats-grid">
-            <article class="stat-card"><div class="stat-top"><span>Materi dipelajari</span><span class="stat-icon blue">▤</span></div><strong id="statMaterials">0</strong><small>Topik ditandai selesai</small></article>
-            <article class="stat-card"><div class="stat-top"><span>Soal dikerjakan</span><span class="stat-icon purple">✎</span></div><strong id="statAnswered">0</strong><small>Total jawaban latihan</small></article>
-            <article class="stat-card"><div class="stat-top"><span>Rata-rata nilai</span><span class="stat-icon green">％</span></div><strong id="statAverage">0%</strong><small>Dari latihan dan tryout</small></article>
-            <article class="stat-card"><div class="stat-top"><span>Tryout selesai</span><span class="stat-icon orange">◷</span></div><strong id="statTryouts">0</strong><small>Simulasi telah diselesaikan</small></article>
-          </div>
-          <div class="content-grid">
-            <div class="panel">
-              <div class="panel-heading"><div><h2>Mulai belajar</h2><p>Pilih bagian yang ingin kamu pelajari hari ini.</p></div><span class="heading-mark">✦</span></div>
-              <div class="quick-grid">
-                <button class="quick-card" data-page="materi"><span class="quick-icon blue">▤</span><b>Materi SKD</b><small>Pelajari TWK, TIU, dan TKP</small><span class="quick-arrow">→</span></button>
-                <button class="quick-card" data-page="latihan"><span class="quick-icon purple">✎</span><b>Latihan soal</b><small>Asah kemampuan dengan soal</small><span class="quick-arrow">→</span></button>
-                <button class="quick-card" data-page="tryout"><span class="quick-icon orange">◷</span><b>Tryout CPNS</b><small>Simulasi ujian dengan timer</small><span class="quick-arrow">→</span></button>
-              </div>
-            </div>
-            <div class="panel quote-panel"><div class="quote-symbol">“</div><h2>Proses kecil hari ini membangun hasil besar esok hari.</h2><p>Fokus pada kemajuan, bukan kesempurnaan.</p><div class="quote-line"></div><small>RUANG BELAJAR CPNS</small></div>
-          </div>
-          <div class="panel recent-panel"><div class="panel-heading"><div><h2>Aktivitas belajar</h2><p>Ringkasan aktivitas terakhirmu.</p></div><button class="text-button" data-page="progres">Lihat progres →</button></div><div id="recentActivity" class="empty-state">Belum ada aktivitas. Yuk mulai belajar hari ini!</div></div>
-        </section>
 
-        <section id="page-materi" class="page">
-          <div class="page-heading"><div><div class="eyebrow">PERPUSTAKAAN BELAJAR</div><h1>Materi Seleksi Kompetensi Dasar</h1><p class="muted">Pelajari konsep penting dan tandai materi yang sudah kamu kuasai.</p></div></div>
-          <div class="filter-row"><div class="search-box"><span>⌕</span><input id="materialSearch" placeholder="Cari materi..." aria-label="Cari materi"></div><div class="filter-chips"><button class="chip active" data-filter="Semua">Semua</button><button class="chip" data-filter="TWK">TWK</button><button class="chip" data-filter="TIU">TIU</button><button class="chip" data-filter="TKP">TKP</button></div></div>
-          <div id="materialsGrid" class="materials-grid"></div>
-        </section>
+      <section id="beranda" class="welcome-panel">
+        <div>
+          <span class="eyebrow">Selamat datang, pejuang CPNS!</span>
+          <h1>Belajar hari ini,<br>siap hadapi SKD.</h1>
+          <p>Latihan TWK, TIU, dan TKP dengan pembahasan setelah selesai.</p>
+        </div>
+        <div class="welcome-panel__art mascot" aria-label="Ilustrasi belajar">🎓</div>
+      </section>
 
-        <section id="page-latihan" class="page">
-          <div class="page-heading"><div><div class="eyebrow">UJI PEMAHAMAN</div><h1>Latihan Soal</h1><p class="muted">Kerjakan soal pilihan ganda dan pelajari pembahasannya.</p></div></div>
-          <div class="practice-layout"><div class="panel practice-panel"><div class="question-meta"><span class="tag" id="practiceCategory">TWK</span><span id="practiceCounter">Soal 1 dari 6</span></div><h2 id="practiceQuestion"></h2><div id="practiceOptions" class="options-list"></div><div id="practiceFeedback" class="feedback hidden"></div><div class="question-controls"><button class="btn btn-light" id="practicePrev">Sebelumnya</button><button class="btn btn-primary" id="practiceNext">Periksa jawaban</button></div></div><aside class="panel practice-side"><h3>Petunjuk latihan</h3><ul><li>Pilih satu jawaban yang paling tepat.</li><li>Tekan tombol periksa untuk melihat hasil.</li><li>Baca pembahasan agar lebih memahami konsep.</li></ul><div class="mini-progress"><div class="mini-progress-head"><span>Jawaban benar</span><b id="practiceScore">0</b></div><div class="progress-track"><i id="practiceScoreBar"></i></div></div></aside></div>
-        </section>
-
-        <section id="page-tryout" class="page">
-          <div class="page-heading"><div><div class="eyebrow">SIMULASI UJIAN</div><h1>Tryout CPNS</h1><p class="muted">Latih manajemen waktu melalui simulasi ujian sederhana.</p></div></div>
-          <div id="tryoutIntro" class="panel tryout-intro"><div class="tryout-illustration">◷</div><div><span class="tag tag-orange">SIMULASI SKD</span><h2>Tryout Mini CPNS</h2><p>Kerjakan 6 soal campuran TWK, TIU, dan TKP dalam waktu 10 menit. Hasil akan ditampilkan setelah kamu menyelesaikan ujian.</p><div class="tryout-facts"><span>▤ 6 Soal</span><span>◷ 10 Menit</span><span>✓ Hasil otomatis</span></div><button class="btn btn-primary" id="startTryout">Mulai tryout <span>→</span></button></div></div>
-          <div id="tryoutExam" class="panel exam-panel hidden"><div class="exam-top"><div><span class="tag tag-orange">TRYOUT MINI</span><h2 id="examTitle">Soal 1</h2></div><div class="timer-box"><small>SISA WAKTU</small><strong id="timer">10:00</strong></div></div><div class="exam-progress"><i id="examProgressBar"></i></div><p id="examQuestion" class="exam-question"></p><div id="examOptions" class="options-list"></div><div class="exam-bottom"><span id="examCounter">1 / 6</span><div><button class="btn btn-light" id="examPrev">Kembali</button> <button class="btn btn-primary" id="examNext">Selanjutnya</button></div></div></div>
-          <div id="tryoutResult" class="panel result-panel hidden"></div>
-        </section>
-
-        <section id="page-progres" class="page">
-          <div class="page-heading"><div><div class="eyebrow">PANTAU PERKEMBANGAN</div><h1>Progres Belajar</h1><p class="muted">Lihat pencapaianmu dan bagian yang masih perlu ditingkatkan.</p></div><button class="btn btn-light" id="resetProgress">Atur ulang progres</button></div>
-          <div class="stats-grid"><article class="stat-card"><div class="stat-top"><span>Materi selesai</span><span class="stat-icon blue">▤</span></div><strong id="progressMaterials">0</strong><small>Dari seluruh topik</small></article><article class="stat-card"><div class="stat-top"><span>Soal dijawab</span><span class="stat-icon purple">✎</span></div><strong id="progressAnswered">0</strong><small>Latihan dan tryout</small></article><article class="stat-card"><div class="stat-top"><span>Rata-rata nilai</span><span class="stat-icon green">％</span></div><strong id="progressAverage">0%</strong><small>Persentase jawaban benar</small></article><article class="stat-card"><div class="stat-top"><span>Tryout selesai</span><span class="stat-icon orange">◷</span></div><strong id="progressTryouts">0</strong><small>Simulasi selesai</small></article></div>
-          <div class="panel"><div class="panel-heading"><div><h2>Penyelesaian materi</h2><p>Persentase topik yang sudah kamu pelajari.</p></div></div><div id="subjectProgress" class="subject-progress"></div></div>
-          <div class="panel recent-panel"><div class="panel-heading"><div><h2>Riwayat aktivitas</h2><p>Catatan hasil belajar di perangkat ini.</p></div></div><div id="activityHistory" class="empty-state">Belum ada riwayat aktivitas.</div></div>
-        </section>
+      <div class="search-bar">
+        <span class="search-bar__icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="Cari paket latihan, materi, atau topik..." aria-label="Cari materi">
       </div>
-      <footer class="footer">Ruang Belajar CPNS <span>•</span> Belajar mandiri, selangkah lebih siap.</footer>
+
+      <section class="daily-target card">
+        <div><strong>Target belajar hari ini</strong><br><span id="targetText">Selesaikan satu paket latihan</span></div>
+        <div class="target-count"><strong id="completedCount">0</strong><span> / 20 paket</span></div>
+      </section>
+
+      <section id="materi" class="section">
+        <div class="section__heading">
+          <div><h2>Kenali Subtes SKD</h2><p>Materi mengacu pada Lampiran I KepmenPANRB 674/2026.</p></div>
+        </div>
+        <div class="grid grid--3">
+          <article class="subject-card subject-card--twk"><div class="subject-card__icon">⚑</div><h3>TWK</h3><p>Wawasan Kebangsaan · 5 ruang lingkup</p></article>
+          <article class="subject-card subject-card--tiu"><div class="subject-card__icon">♧</div><h3>TIU</h3><p>Verbal, numerik, dan figural</p></article>
+          <article class="subject-card subject-card--tkp"><div class="subject-card__icon">♡</div><h3>TKP</h3><p>Karakteristik Pribadi · 6 ruang lingkup</p></article>
+        </div>
+        <div class="topic-grid section">
+          <div class="topic-card"><span class="topic-card__icon">🇮🇩</span><div><strong>Nasionalisme</strong><small>Cinta tanah air & persatuan</small></div></div>
+          <div class="topic-card"><span class="topic-card__icon">◇</span><div><strong>Integritas</strong><small>Jujur & bertanggung jawab</small></div></div>
+          <div class="topic-card"><span class="topic-card__icon">🛡</span><div><strong>Bela Negara</strong><small>Kesadaran berbangsa</small></div></div>
+          <div class="topic-card"><span class="topic-card__icon">⚖</span><div><strong>Konsensus Kebangsaan</strong><small>Pancasila, UUD, NKRI, Bhinneka</small></div></div>
+          <div class="topic-card"><span class="topic-card__icon">Aa</span><div><strong>Bahasa Indonesia</strong><small>Kebahasaan & pemahaman</small></div></div>
+          <div class="topic-card"><span class="topic-card__icon">▦</span><div><strong>TIU & TKP</strong><small>Penalaran dan situasi kerja</small></div></div>
+        </div>
+      </section>
+
+      <section id="paket" class="section">
+        <div class="section__heading">
+          <div><h2>Arena Latihan</h2><p>20 paket latihan mini, masing-masing 6 soal: 2 TWK, 2 TIU, dan 2 TKP.</p></div>
+          <span class="badge badge--gold">Bank latihan 2026</span>
+        </div>
+        <div class="notice"><strong>Catatan:</strong> Paket ini adalah latihan ringkas, bukan simulasi SKD penuh. Simulasi resmi mengikuti 110 soal: 30 TWK, 35 TIU, 45 TKP.</div>
+        <div id="packageGrid" class="grid grid--3 package-grid"></div>
+      </section>
+
+      <section id="quizSection" class="section quiz-section hidden">
+        <div class="quiz-top">
+          <div><span class="eyebrow" id="quizEyebrow">PAKET LATIHAN</span><h2 id="quizTitle">Paket 01</h2><p id="quizMeta" class="page-subtitle">6 soal latihan</p></div>
+          <div class="exam-timer" id="timer">10:00</div>
+        </div>
+        <div class="quiz-progress"><div id="quizProgress"></div></div>
+        <div class="quiz-layout">
+          <article class="exam-question">
+            <div class="exam-question__meta"><span id="questionCategory">TWK</span><span id="questionCount">Soal 1 dari 6</span></div>
+            <h3 id="questionText" class="exam-question__text"></h3>
+            <div id="answerOptions" class="answer-list"></div>
+            <div id="questionHint" class="question-hint hidden"></div>
+            <div class="quiz-actions">
+              <button id="hintBtn" class="btn btn--light" type="button">Lihat petunjuk</button>
+              <div class="action-right"><button id="prevBtn" class="btn btn--light" type="button">Sebelumnya</button><button id="nextBtn" class="btn" type="button">Berikutnya</button></div>
+            </div>
+          </article>
+          <aside class="exam-sidebar">
+            <strong>Daftar soal</strong><p class="muted small">Pilih nomor untuk berpindah.</p>
+            <div id="questionMap" class="question-map"></div>
+            <button id="finishBtn" class="btn btn--block finish-btn" type="button">Selesaikan latihan</button>
+          </aside>
+        </div>
+      </section>
+
+      <section id="resultSection" class="section hidden">
+        <div class="card result-card">
+          <span class="eyebrow">HASIL LATIHAN</span>
+          <h2 id="resultTitle">Latihan selesai!</h2>
+          <div class="result-score" id="resultScore">0%</div>
+          <p id="resultSummary" class="muted"></p>
+          <div id="resultBreakdown" class="result-breakdown"></div>
+          <div class="result-actions"><button id="reviewBtn" class="btn" type="button">Lihat pembahasan</button><button id="retryBtn" class="btn btn--light" type="button">Ulangi paket</button><button id="backPackagesBtn" class="btn btn--light" type="button">Kembali ke paket</button></div>
+        </div>
+        <div id="reviewList" class="review-list hidden"></div>
+      </section>
+
+      <section id="progres" class="section">
+        <div class="section__heading"><div><h2>Progres Belajar</h2><p>Ringkasan aktivitas pada perangkat ini.</p></div></div>
+        <div class="grid grid--3">
+          <div class="stat-card"><span>Paket selesai</span><strong id="statPackages">0</strong></div>
+          <div class="stat-card"><span>Total percobaan</span><strong id="statAttempts">0</strong></div>
+          <div class="stat-card"><span>Rata-rata nilai</span><strong id="statAverage">0%</strong></div>
+        </div>
+        <p class="small muted">Progres tersimpan secara lokal di browser perangkat ini (localStorage).</p>
+      </section>
+
+      <footer class="footer">
+        <strong>SAKU CPNS</strong> · Materi latihan disusun sebagai sarana belajar mandiri.
+        <div>Sumber acuan: KepmenPANRB Nomor 674 Tahun 2026, Lampiran I dan II.</div>
+      </footer>
     </main>
   </div>
   <script src="script.js"></script>
